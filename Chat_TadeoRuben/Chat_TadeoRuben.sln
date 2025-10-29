@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chat_TadeoRuben", "Chat_TadeoRuben.csproj", "{7CBD3A1D-FAAB-4FC6-A4EE-1B35E2A65EC8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClienteChatForm", "..\ClienteChatForm\ClienteChatForm.csproj", "{1E4AA7B3-31DD-412F-873D-3E07CEA0098F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7CBD3A1D-FAAB-4FC6-A4EE-1B35E2A65EC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CBD3A1D-FAAB-4FC6-A4EE-1B35E2A65EC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CBD3A1D-FAAB-4FC6-A4EE-1B35E2A65EC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CBD3A1D-FAAB-4FC6-A4EE-1B35E2A65EC8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E4AA7B3-31DD-412F-873D-3E07CEA0098F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E4AA7B3-31DD-412F-873D-3E07CEA0098F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E4AA7B3-31DD-412F-873D-3E07CEA0098F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E4AA7B3-31DD-412F-873D-3E07CEA0098F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A5BCE458-4E37-4E12-AC7F-7D960444033C}
+	EndGlobalSection
+EndGlobal
